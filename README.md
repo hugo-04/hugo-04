@@ -10,10 +10,46 @@
 
 Desarrollador backend con **más de 3 años de experiencia** en Java, microservicios y APIs REST. También trabajo el frontend con React y Next.js.
 
+No me limito a cerrar tareas: busco entender qué problema hay detrás, propongo cómo resolverlo y me involucro hasta que funciona en producción.
+
 - 📍 Lima, Perú
 - 💼 Abierto a oportunidades **Backend Java** y **Full Stack** (híbrido o remoto)
-- 🎓 Ingeniería de Software, Universidad Autónoma del Perú (en curso)
 - 🌎 Español nativo · Inglés intermedio (B1)
+
+## 🤝 Cómo trabajo
+
+- **Primero entiendo** el problema y luego propongo la solución.
+- **En equipo:** alrededor de 3 años trabajando con Scrum.
+- **IA con criterio:** la uso para avanzar más rápido y reviso lo que entrego.
+
+## 🔄 Ciclo de vida del software
+
+```mermaid
+flowchart LR
+    A[Análisis] --> B[Diseño] --> C[Desarrollo] --> D[Pruebas] --> E[Despliegue] --> F[Operación]
+    F -. mejora continua .-> A
+```
+
+| Etapa | Qué hago | Herramientas y prácticas |
+|---|---|---|
+| **Análisis** | Analizo el impacto y estimo las tareas | Scrum, Jira |
+| **Diseño** | Modelo la solución, la base de datos y las APIs | UML (intermedio), OpenAPI contract-first, arquitectura hexagonal y limpia, SOLID, patrones de diseño |
+| **Desarrollo** | Construyo backend y frontend | Java, Spring Boot, Quarkus, React, Next.js, GitFlow |
+| **Pruebas y calidad** | Pruebo y reviso el código | JUnit, Mockito, SonarQube, Checkstyle, Fortify, code review |
+| **Despliegue** | Integro y publico los cambios | Docker, Kubernetes, Jenkins, GitHub Actions |
+| **Operación** | Monitoreo, doy mantenimiento y documento | Grafana, Kibana, documentación técnica |
+
+## 💡 Cómo aporto valor
+
+- Propuse e implementé el **patrón Saga con compensación** para que una devolución anule la factura y reponga el stock.
+- Trabajé en un buscador de cotizaciones que pasó de **50 a 200–300 usuarios diarios**.
+- Creé un agente de IA que redujo **más de 60 %** el tiempo de respuesta.
+- Automaticé la carga de **más de 5,000 productos** con Spring Batch.
+
+## 🎓 Formación
+
+- **Egresado** de Diseño y Desarrollo de Software, Instituto Certus (2021 – 2023)
+- Ingeniería de Software, Universidad Autónoma del Perú (en curso)
 
 ## 🚀 Proyectos destacados
 
@@ -34,6 +70,12 @@ Sitio e-commerce de productos eléctricos, creado y mantenido por mí.
 - Next.js (full stack), PostgreSQL y Cloudflare R2
 - VPS en Hetzner con despliegue por GitHub Actions
 - Más de 2,000 usuarios al mes
+
+### 🏭 Insumind Perú · [insumindperu.pe](https://insumindperu.pe)
+Sitio web de insumos mineros industriales, con catálogo por categorías y cotización.
+
+- Creé la base del código, la estructura y gran parte de la implementación
+- El sitio tiene mejoras posteriores que no son de mi autoría
 
 ### 👥 Gestión de clientes e indicadores
 [Backend](https://github.com/hugo-04/Reto-04-Backend) · [Frontend](https://github.com/hugo-04/Reto_04_Frontend)
@@ -83,5 +125,5 @@ LangChain · LangGraph · RAG · MCP · GitHub Copilot · Claude
 | Dónde | Qué hice |
 |---|---|
 | **NTT DATA** · sector bancario | Microservicios con Quarkus, APIs REST, Kafka, gestión de secretos y despliegues CI/CD |
-| **Corpelima** | CRM empresarial con Spring Boot, WebFlux y React/Next.js; agente de IA que redujo más de 60 % el tiempo de respuesta; carga de más de 5,000 productos con Spring Batch |
+| **Corpelima** | CRM empresarial con Spring Boot, WebFlux y React/Next.js; agente de IA y cargas masivas con Spring Batch |
 | **Freelance** | Sistema de gestión de citas médicas con microservicios en Java y Spring Boot, JUnit y Mockito |
