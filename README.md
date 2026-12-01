@@ -118,10 +118,19 @@ Sitio web de insumos mineros industriales, con catálogo por categorías y cotiz
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit%20%2B%20Mockito-25A162?logo=junit5&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?logo=sonarqubeserver&logoColor=white)
 
-**IA generativa**<br>
-LangChain · LangGraph · RAG · MCP · GitHub Copilot · Claude
+**IA generativa · LLM y agentes**<br>
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?logo=langgraph&logoColor=white)
+![Semantic Kernel](https://img.shields.io/badge/Semantic%20Kernel-512BD4?logo=dotnet&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white)
+![RAG y embeddings](https://img.shields.io/badge/RAG%20%2B%20Embeddings-0F766E)
+![Weaviate](https://img.shields.io/badge/Weaviate-00A86B)
+![OpenAI API](https://img.shields.io/badge/OpenAI%20API-412991)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?logo=googlegemini&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?logo=claude&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?logo=githubcopilot&logoColor=white)
 
 ## 💼 Experiencia
 
