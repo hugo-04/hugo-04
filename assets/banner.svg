@@ -4,7 +4,7 @@
   <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
     <text x="64" y="104" font-size="50" font-weight="700" fill="#ffffff">Edseld Hugo Vega</text>
     <text x="64" y="150" font-size="28" fill="#7cc4ff">Desarrollador Backend Java · Full Stack</text>
-    <text x="64" y="190" font-size="20" fill="#cddaee">Spring Boot · Quarkus · Kafka · Microservicios · React · Azure · AWS</text>
+    <text x="64" y="190" font-size="20" fill="#cddaee">Spring Boot · Quarkus · Kafka · Microservicios · React · Next.js · Node.js · Azure · AWS</text>
   </g>
   <line x1="94" y1="244" x2="774" y2="244" stroke="#3b5f8f" stroke-width="3"/>
   <g font-family="Consolas, Menlo, monospace" font-size="15" fill="#cddaee" text-anchor="middle">
