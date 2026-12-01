@@ -8,7 +8,7 @@
 
 ## 👋 Sobre mí
 
-Desarrollador backend con **más de 3 años de experiencia** en Java, microservicios y APIs REST. También trabajo el frontend con React y Next.js.
+Desarrollador backend con **más de 3 años de experiencia** en Java, microservicios y APIs REST. También trabajo el frontend con React y Next.js, además de Node.js. En las páginas web que creo como freelance también trabajo el SEO y el posicionamiento en buscadores.
 
 No me limito a cerrar tareas: busco entender qué problema hay detrás, propongo cómo resolverlo y me involucro hasta que funciona en producción.
 
@@ -70,11 +70,13 @@ Sitio e-commerce de productos eléctricos, creado y mantenido por mí.
 - Next.js (full stack), PostgreSQL y Cloudflare R2
 - VPS en Hetzner con despliegue por GitHub Actions
 - Más de 2,000 usuarios al mes
+- SEO y posicionamiento en buscadores
 
 ### 🏭 Insumind Perú · [insumindperu.pe](https://insumindperu.pe)
 Sitio web de insumos mineros industriales, con catálogo por categorías y cotización.
 
 - Creé la base del código, la estructura y gran parte de la implementación
+- SEO y posicionamiento en buscadores
 - El sitio tiene mejoras posteriores que no son de mi autoría
 
 ### 👥 Gestión de clientes e indicadores
@@ -89,6 +91,7 @@ Sitio web de insumos mineros industriales, con catálogo por categorías y cotiz
 ![Java](https://img.shields.io/badge/Java%208--21-ED8B00?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white)
 ![Quarkus](https://img.shields.io/badge/Quarkus-4695EB?logo=quarkus&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?logo=apachekafka&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white)
@@ -126,4 +129,4 @@ LangChain · LangGraph · RAG · MCP · GitHub Copilot · Claude
 |---|---|
 | **NTT DATA** · sector bancario | Microservicios con Quarkus, APIs REST, Kafka, gestión de secretos y despliegues CI/CD |
 | **Corpelima** | CRM empresarial con Spring Boot, WebFlux y React/Next.js; agente de IA y cargas masivas con Spring Batch |
-| **Freelance** | Sistema de gestión de citas médicas con microservicios en Java y Spring Boot, JUnit y Mockito |
+| **Freelance** | Páginas web con SEO y posicionamiento en buscadores; sistema de gestión de citas médicas con microservicios en Java y Spring Boot, JUnit y Mockito |
