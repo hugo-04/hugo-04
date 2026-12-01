@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Edseld Hugo Vega, desarrollador backend Java">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#14325c"/></linearGradient></defs>
+  <rect width="1200" height="300" rx="16" fill="url(#g)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="104" font-size="50" font-weight="700" fill="#ffffff">Edseld Hugo Vega</text>
+    <text x="64" y="150" font-size="28" fill="#7cc4ff">Desarrollador Backend Java · Full Stack</text>
+    <text x="64" y="190" font-size="20" fill="#cddaee">Spring Boot · Quarkus · Kafka · Microservicios · React · Azure · AWS</text>
+  </g>
+  <line x1="94" y1="244" x2="774" y2="244" stroke="#3b5f8f" stroke-width="3"/>
+  <g font-family="Consolas, Menlo, monospace" font-size="15" fill="#cddaee" text-anchor="middle">
+    <g fill="#7cc4ff"><circle cx="94" cy="244" r="8"/><circle cx="264" cy="244" r="8"/><circle cx="434" cy="244" r="8"/><circle cx="604" cy="244" r="8"/><circle cx="774" cy="244" r="8"/></g>
+    <text x="94" y="274">commit</text><text x="264" y="274">build</text><text x="434" y="274">test</text><text x="604" y="274">sonarqube</text><text x="774" y="274">deploy</text>
+  </g>
+</svg>
