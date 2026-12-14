@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="mailto:edseldvegavega@gmail.com"><img src="https://img.shields.io/badge/Email-edseldvegavega%40gmail.com-D14836?logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://linkedin.com/in/edseldvega"><img src="https://img.shields.io/badge/LinkedIn-edseldvega-0A66C2" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/edseld-hugo-vega"><img src="https://img.shields.io/badge/LinkedIn-edseldvega-0A66C2" alt="LinkedIn"></a>
   <a href="https://electrothina.com"><img src="https://img.shields.io/badge/En%20producci%C3%B3n-electrothina.com-2ea44f" alt="Sitio en producción"></a>
 </p>
 
